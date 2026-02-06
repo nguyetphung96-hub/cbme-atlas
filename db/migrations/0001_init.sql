@@ -1,0 +1,10 @@
+-- TODO: create tables: users, roles, curriculum (PLO/PI/CLO), mappings, results, surveys, feedback, event_log
+-- Example:
+-- create table public.event_log (
+--   id bigserial primary key,
+--   event_type text not null,
+--   actor_id uuid,
+--   actor_role text,
+--   payload jsonb not null default '{}'::jsonb,
+--   created_at timestamptz not null default now()
+-- );

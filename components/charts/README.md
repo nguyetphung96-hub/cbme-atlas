@@ -1,0 +1,1 @@
+Charts (heatmap/progress) placeholder.

@@ -1,0 +1,9 @@
+-- TODO: Put Row-Level Security policies here (one file per table is recommended).
+-- Enable RLS example:
+-- alter table public.event_log enable row level security;
+--
+-- Policy example:
+-- create policy "read_own_events"
+-- on public.event_log
+-- for select
+-- using (auth.uid() = actor_id);
